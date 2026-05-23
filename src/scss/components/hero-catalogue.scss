@@ -1,0 +1,81 @@
+@use "@scss/utils/variables" as *;
+@use "@scss/utils/mixins" as *;
+
+.hero-catalogue {
+  width: 100%;
+  padding: 29px 0;
+  padding-bottom: 27px;
+  border-bottom: 1px solid #d9d9d9;
+  background-color: $color-main-white;
+
+  &__container {
+    max-width: 959px;
+    margin: 0 auto;
+
+  }
+
+  &__swiper {
+    width: 100%;
+    .swiper-wrapper {
+      display: flex;
+      // gap: 50px;
+    }
+    .swiper-slide {
+      display: flex;
+      justify-content: center;
+      // margin-right: 0 !important;
+      width: fit-content;
+    }
+  }
+
+  &__link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: rgb(45, 45, 45, 0.7);
+    font-weight: $font-weight-regular;
+    font-size: 16px;
+    gap: 11px;
+    text-align: center;
+      &.active {
+        color: #36DD65;
+        .hero-catalogue__icon {
+          svg {
+            filter: brightness(0) saturate(100%) invert(67%) sepia(72%) saturate(418%) hue-rotate(76deg) brightness(96%) contrast(89%);
+          }
+        }
+      }
+  }
+
+  &__icon {
+      height: 45px;
+      display: flex;
+      align-items: center;
+        .icon-noutparts_hero-matrix {
+          width: 54px;
+          height: 34px;
+        }
+        .icon-noutparts_hero-battery {
+          width: 45px;
+          height: 48px;
+        }
+        .icon-noutparts_hero-disks {
+          width: 61px;
+          height: 44px;
+        }
+        .icon-noutparts_hero-keyboards {
+          width: 58px;
+          height: 28px;
+        }
+        .icon-noutparts_hero-ram {
+          width: 58px;
+          height: 36px;
+        }
+        .icon-noutparts_hero-power {
+          width: 68px;
+          height: 45px;
+          margin-left: 19px;
+        }
+  }
+}

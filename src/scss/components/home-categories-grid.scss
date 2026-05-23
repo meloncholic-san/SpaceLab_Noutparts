@@ -1,0 +1,39 @@
+.home-categories-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 1231px;
+  margin: 0 auto;
+
+
+&__vertical-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+&__top-row {
+  display: flex;
+  width: 100%;
+  gap: 40px;
+  > :first-child {
+    width: 26.24%;
+    flex-shrink: 0;
+  }
+  
+  > :nth-child(2) {
+    width: 40.29%;
+    flex-shrink: 0;
+  }
+
+  > :last-child {
+    width: 27%;
+    flex-shrink: 0;
+  }
+}
+  
+  &__bottom-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}

@@ -1,0 +1,115 @@
+.brands-grid {
+    &__wrapper {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        align-items: center;
+        justify-items: center;
+    }
+}
+.main-brands {
+    max-width: 1227px;
+    margin: 0 auto;
+    margin-top: 70px;
+    // margin-bottom: 110px;
+    .brand-item {
+        &.HP {
+        transform: translate(-35px, 2px);
+        }
+        &.Dell {
+        transform: translate(-53px, 5px);
+        }
+        &.Gygabite {
+        transform: translate(-6px, 2px);
+        }
+        &.Lenovo {
+        transform: translate(55px, 1px);
+        }
+        &.Bell {
+        transform: translate(-36px, 1px);
+            img {
+            max-width: 118px;
+            }
+
+        }
+        &.Fujitsu {
+        transform: translate(-50px, 0px);
+        }
+        &.Samsung {
+        transform: translate(-8px, 0px);
+        }
+        &.Kingston {
+        transform: translate(47px, 0px);
+        }
+    }
+}
+
+.header-brands {
+    background-color: white;
+    max-width: 1228px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    padding: 46px 0;
+
+    .brands-grid__wrapper {
+        grid-template-columns: repeat(5, 1fr);
+        max-width: 740px;
+        width: 740px;
+    }
+    .brand-item {
+        padding: 15px 10px;
+        width: fit-content;
+        &.Asus {
+            img {
+            max-width: 115px;
+            }
+        }
+        &.Apple {
+            img {
+            max-width: 45px;
+            }
+        }
+        &.HP {
+            img {
+            max-width: 45px;
+            }
+        }
+        &.Dell {
+            img {
+            max-width: 82px;
+            }
+        }
+        &.Gigabyte {
+            img {
+            max-width: 110px;
+            }
+        }
+        &.Sony {
+            img {
+            max-width: 110px;
+            }
+        }
+        &.Acer {
+            img {
+            max-width: 94px;
+            }
+        }
+        &.Lenovo {
+            img {
+            max-width: 115px;
+            }
+        }
+        &.Bell {
+            img {
+            max-width: 82px;
+            }
+
+
+        }
+        &.Fujitsu {
+            img {
+            max-width: 95px;
+            }
+        }
+    }
+}

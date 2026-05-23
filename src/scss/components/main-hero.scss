@@ -1,0 +1,259 @@
+@use "@scss/utils/variables" as *;
+@use "@scss/utils/mixins" as *;
+
+.main-hero {
+  margin-top: 34px;
+  margin-bottom: 44px;
+
+  .container {
+    max-width: 1231px;
+    margin: 0 auto;
+
+    @include respond-to(lg) {
+      padding: 0 20px;
+    }
+  }
+
+  &__wrapper {
+    position: relative;
+
+    display: flex;
+    justify-content: space-between;
+
+    overflow: hidden;
+
+    // min-height: 640px;
+    padding: 48px 80px 56px 78px;
+
+    background-color: #020202;
+  }
+
+  /* LEFT */
+
+  &__content {
+    position: relative;
+    z-index: 2;
+    max-width: 418px;
+  }
+
+  &__title {
+    color: #F2FDF0;
+    font-size: 36px;
+    font-weight: $font-weight-bold;
+    margin-bottom: 14px;
+    letter-spacing: 2px;
+    line-height: 1.3em;
+  }
+
+  &__description {
+    font-weight: $font-weight-medium;
+    font-size: 20px;
+    color: white;
+    margin-bottom: 22px;
+    line-height: 1.5em;
+  }
+
+  &__features {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 22px;
+  }
+
+  &__feature {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+  }
+
+  &__feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 22px;
+    height: 22px;
+
+    svg {
+      width: 100%;
+      height: 100%;
+      margin-top: 8px;
+      fill: $color-main-white;
+    }
+  }
+
+  &__feature-text {
+    color: white;
+    font-size: 18px;
+    font-weight: $font-weight-regular;
+  }
+
+  &__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: -7px;
+    margin-top: 4px;
+    width: 226px;
+    height: 52px;
+    border-radius: 40px;
+    background-color: #36dd65;
+    color: $color-main-white;
+    font-size: 16px;
+    font-weight: $font-weight-bold;
+    text-transform: uppercase;
+
+    transition:
+      transform 0.2s ease,
+      opacity 0.2s ease;
+
+    &:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+    }
+  }
+
+  /* RIGHT */
+
+  &__visual {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    width: 100%;
+    max-width: 640px;
+  }
+
+  &__top-info {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    align-self: flex-end;
+    max-width: 326px;
+    margin-top: 6px;
+  }
+
+  &__top-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 54px;
+    height: 54px;
+
+    border-radius: 50%;
+    background-color: $color-main-white;
+
+    svg {
+      width: 30px;
+      height: 30px;
+    }
+  }
+
+  &__top-text {
+    color: $color-main-white;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: $font-weight-medium;
+    line-height: 1.5em;
+    letter-spacing: 0.1em;
+  }
+
+  &__laptop {
+    position: absolute;
+
+    top: 90px;
+    left: 50%;
+
+    width: 100%;
+
+    transform: translateX(-48%);
+
+    img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      position: relative;
+    }
+
+    &--top {
+    z-index: 1;
+    transform: translate(17%, 6%);
+    max-width: 415px;
+    }
+    &--bottom {
+      z-index: 0;
+      max-width: 480px;
+      right: -20px;
+      top: -49px;
+
+    }
+  }
+
+  /* STATS */
+
+  &__stats {
+    position: relative;
+    z-index: 2;
+    align-self: flex-end;
+    width: 100%;
+    max-width: 275px;
+    margin-bottom: -20px;
+  }
+
+  &__stats-label {
+    margin-bottom: 20px;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-left: 5px;
+  }
+
+  &__stats-content {
+    display: flex;
+    // align-items: center;
+    // gap: 32px;
+    justify-self: flex-end;
+  }
+
+  &__divider {
+    width: 1px;
+    height: 76px;
+    background-color: rgba(255, 255, 255, 0.9);
+    transform: rotate(25deg) translateY(-10px) translateX(-2px);
+    margin-left: 47px;
+    margin-right: 40px;
+  }
+
+  &__stat {
+    display: flex;
+    flex-direction: column;
+    margin-top: -12px;
+    margin-left: -8px;
+  }
+
+  &__stat-number {
+    color: $color-main-white;
+    font-size: 48px;
+    letter-spacing: 0.1em;
+    font-weight: $font-weight-bold;
+  }
+
+  &__stat-text {
+    font-size: 12px;
+    font-weight: $font-weight-regular;
+    text-transform: uppercase;
+    color: white;
+    margin-top: -5px;
+    margin-left: 0px;
+    text-align: center;
+    letter-spacing: 1px;
+  }
+}

@@ -1,0 +1,98 @@
+@use "@scss/utils/variables" as *;
+@use "@scss/utils/mixins" as *;
+
+.category-banner-card {
+position: relative;  
+display: block;       
+overflow: hidden; 
+padding-left: 34px;
+padding-top: 32px;
+img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+&__title {
+    font-weight: $font-weight-bold;
+    font-size: 32px;
+    color: black;
+    text-transform: uppercase;
+}
+&--large {
+    height: 648px;
+    img {
+        position: absolute;
+        bottom: 0;
+    }
+}
+&--small {
+    height: 304px;
+    img {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        // scale: 0.8;
+        width: auto;
+    }
+}
+&--medium {
+    height: 304px;
+    img {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        // scale: 0.8;
+        width: auto;
+    }
+}
+
+&--battery {
+    background-color: #EDFBF7;
+    img {
+        max-width: 309px;
+        bottom: 45px;
+        right: 0px;
+    }
+}
+&--power {
+    background-color: #F8F8F8;
+    img {
+        max-width: 456px;
+        right: 0px;
+    }
+}
+&--matrix {
+    background-color: #EAFDED;
+}
+&--keyboard {
+    background-color: #F4F4EE;
+}
+&--ram {
+    background-color: #F3FFEC;
+}
+&--hdd {
+    background-color: #F0F3F4;
+}
+
+&__button {
+    position: absolute;
+    width: 197px;
+    height: 48px;
+    background-color: #36DD65;
+    color: white;
+    text-align: center;
+    border-radius: 40px;
+    font-size: 14px;
+    font-weight: $font-weight-bold;
+    font-family: $font-family-main;
+    margin-top: 65px;
+    margin-left: 26px;
+    transition: all 1s ease;
+}
+&__link{
+    color: white;
+    text-transform: uppercase;
+}
+
+}
+

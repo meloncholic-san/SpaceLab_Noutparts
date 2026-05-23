@@ -1,0 +1,39 @@
+//products
+
+@keyframes simple-loading-dots {
+    0%, 20% {
+        opacity: 0.2;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0.2;
+    }
+}
+
+//fading
+.fade-enter-active,
+.fade-leave-active {
+  transition: all 0.3s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+//header-dropdown
+.catalog-dropdown-enter-active,
+.catalog-dropdown-leave-active {
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.catalog-dropdown-enter-from,
+.catalog-dropdown-leave-to {
+  opacity: 0;
+  transform: translateY(10px);
+}

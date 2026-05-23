@@ -1,0 +1,274 @@
+@use "@scss/utils/variables" as *;
+@use "@scss/utils/mixins" as *;
+
+.main-products {
+    max-width: 1232px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin-bottom: 145px;
+
+    &::before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 382px;
+        left: 0;
+        background: linear-gradient(to bottom, transparent 0%, white 70%, white 100%);
+        transform: translateY(0%);
+        z-index: 1;
+        bottom: 0;
+    }
+    &__more {
+        position: relative;
+        z-index: 2;
+        cursor: pointer;
+    }
+    &__more-text {
+        font-family: $font-family-main;
+        font-weight: $font-weight-bold;
+        font-size: 16px;
+        line-height: 1.2;
+        color: white;
+        background-color: #28CB56;
+        padding: 16px 30px;
+        border-radius: 28px;
+        max-width: 190px;
+        align-self: center;
+        margin-top: 0;
+        position: absolute;
+        z-index: 1;
+        bottom: 68px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    &__loader {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+
+
+
+
+
+.main-products-tabs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+    margin-left: -7px;
+
+    &__button {
+        padding: 12px 25px;
+        border-radius: 27px;
+        font-family: $font-family-main;
+        font-weight: $font-weight-medium;
+        font-size: 18px;
+        color: #707070;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+        &.active {
+            font-weight: $font-weight-bold;
+            background-color: #36DD65;
+            color: #FFFFFF;
+            .main-products-tabs__button-svg {
+                color: #FFFFFF !important;
+                fill: #FFFFFF !important;
+            }
+        }
+
+        &-svg {
+            max-width: 24px;
+            max-height: 24px;
+            color: #929292 !important;
+            fill: #929292 !important;
+            &.discount {
+                width: 17px;
+                height: 17px;
+            }
+            &.popular {
+                width: 15px;
+                height: 21px;
+            }
+            &.new {
+                width: 11px;
+                height: 16px;
+            }
+        }
+    }
+}
+
+.main-products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    min-height: 676px;
+}
+
+.main-product-card {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    max-width: 278px;
+    border: 1px solid #ECECEC;
+    border-radius: 4px;
+    padding-top: 25px;
+    padding-bottom: 34px;
+    gap: 20px;
+    position: relative;
+
+        &__image-link {
+        width: 100%;
+        max-width: 230px;
+        height: 124px;
+        }
+  
+        &__image {
+        width: 100%;
+        max-height: 124px;
+        object-fit: contain;
+        }
+
+        &__title {
+            font-family: $font-family-main;
+            font-weight: $font-weight-regular;
+            font-size: 16px;
+            color: #19191D;
+            max-width: 200px;
+            min-height: 60px;
+            // text-align: center;
+        }
+
+        &__prices {
+            max-width: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            // padding-right: 20px;
+        }
+        &__price {
+        font-family: $font-family-main;
+        font-weight: $font-weight-bold;
+        font-size: 22px;
+        line-height: 1.5;
+        color: #212121;
+        }
+        &__old-price {
+            background-color: #36DD65;
+            padding: 6px 12px;
+            border-radius: 14px;
+            font-family: $font-family-main;
+            font-weight: $font-weight-bold;
+            font-size: 16px;
+            color: white;
+            text-decoration: line-through;
+        }
+
+        &__favorite {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: white;
+            align-self: flex-end;
+            cursor: pointer;
+            svg {
+                width: 21px;
+                height: 18px;
+            }
+        }
+
+        &__overlay {
+            position: absolute;
+            z-index: 2;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            background-color: rgba(0, 0, 0, 0.8);
+            padding: 27px 27px 5px;
+        }
+
+        &__overlay-price {
+            font-family: $font-family-main;
+            font-weight: $font-weight-bold;
+            font-size: 24px;
+            line-height: 1.5;
+            color: white;
+            margin-top: -11px;
+        }
+
+        &__buy--accent {
+            max-width: 141px;
+            width: 100%;
+            background-color: #36DD65;
+            color: white;
+            border-radius: 30px;
+            padding-top: 12px;
+            padding-bottom: 14px;
+            font-family: $font-family-main;
+            font-weight: $font-weight-bold;
+            font-size: 16px;
+            line-height: 0.95;
+            text-transform: uppercase;
+            margin-top: 10px;
+            cursor: pointer;
+            svg {
+                width: 20px;
+                height: 18px;
+            }
+        }
+
+        &__buy {
+            background-color: #F3F3F3;
+            font-family: $font-family-main;
+            font-weight: $font-weight-bold;
+            font-size: 16px;
+            line-height: 1.5;
+            padding: 10px 0;
+            color: black;
+            border-radius: 30px;
+            margin-top: 62px;
+            max-width: 205px;
+            letter-spacing: 0.1px;
+            width: 100%;
+            align-self: center;
+            margin-bottom: 13px;
+            cursor: pointer;
+        }
+
+        &__details {
+            font-family: $font-family-main;
+            font-weight: $font-weight-bold;
+            font-size: 14px;
+            position: relative;
+            color: white;
+            text-align: center;
+            cursor: pointer;
+            letter-spacing: 0.9px;
+            margin-left: -16px;
+                &::before {
+                    content: "";
+                    position: absolute;
+                    width: 9px;
+                    height: 9px;
+                    border-top: 2px solid white;
+                    border-right: 2px solid white;
+                    right: 30px;
+                    top: 6px;
+                    transform: rotate(45deg);
+                }
+        }
+}

@@ -1,0 +1,20 @@
+// Переменные и миксины подключаются локально где нужны
+@use "@scss/utils/variables" as *;
+@use "@scss/utils/mixins" as *;
+@use "@scss/utils/reset";
+@use "@scss/fonts/fonts";
+@use "@scss/utils/animations";
+
+@import '@scss/components/header.scss';
+@import '@scss/components/hero-catalogue.scss';
+@import '@scss/components/home-categories-grid.scss';
+@import '@scss/components/category-banner-card.scss';
+@import '@scss/components/main-hero.scss';
+@import '@scss/components/brand-grid.scss';
+@import '@scss/components/brand-item.scss';
+@import '@scss/components/main-features.scss';
+@import '@scss/components/footer.scss';
+@import '@scss/components/header-catalog.scss';
+@import "@scss/components/main-products-section.scss";
+@import "@scss/components/header-search.scss";
+@import "@scss/components/mobile-menu.scss";

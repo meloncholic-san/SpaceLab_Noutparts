@@ -1,0 +1,17 @@
+.brand-item {
+    cursor: pointer;
+    padding: 35px 23px;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin-left: -70px;
+    &:hover {
+        outline: 2px solid #E3E3E3;
+    }
+    &.Bell {
+        img {
+        max-width: 118px;
+        }
+
+    }
+}

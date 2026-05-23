@@ -1,0 +1,92 @@
+@use "@scss/utils/variables" as *;
+@use "@scss/utils/mixins" as *;
+
+.main-features {
+  padding: 60px 0;
+  padding-bottom: 52px;
+  
+  .container {
+    background-color: #f3faf2;
+
+    @include respond-to(lg) {
+      padding: 0 20px;
+    }
+  }
+
+  &__wrapper {
+    // display: grid;
+    // grid-template-columns: repeat(3, 1fr);
+    // gap: 140px;
+    display: flex;
+    justify-content: space-between;
+    padding: 90px 0px;
+    max-width: 1110px;
+    margin: 0 auto;
+    @include respond-to(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+    
+      @include respond-exact(xl) {
+      &:nth-child(1) {
+      transform: translate(-82px, -6px);
+      }
+
+      &:nth-child(2) {
+      transform: translate(-50px, -4px);
+      }
+      
+      &:nth-child(3) {
+      transform: translate(-38px, -6px);
+      }
+      }
+
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 62px;
+    height: 62px;
+
+    margin-bottom: 14px;
+
+    border-radius: 10px;
+
+    background-color: #dff6dc;
+
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &__title {
+    margin-bottom: 5px;
+
+    color: #1d1d1d;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.3px;
+  }
+
+  &__description {
+    max-width: 310px;
+    color: #575757;
+    font-size: 16px;
+    line-height: 1.6;
+    letter-spacing: -0.2px;
+    font-family: $font-family-main;
+    font-weight: $font-weight-regular;
+  }
+}

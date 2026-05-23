@@ -1,0 +1,218 @@
+@use "@scss/utils/variables" as *;
+@use "@scss/utils/mixins" as *;
+
+.header__catalog {
+  position: relative;
+}
+
+.header__catalog-dropdown {
+    position: fixed;
+    inset: 0;
+    top: 162px;
+    // left: 50%;
+    // transform: translateX(-50%);
+    z-index: 1000;
+}
+
+.header__catalog-btn.active {
+  background: #49b749;
+  color: white;
+}
+
+.catalog-manu__wrapper {
+    background-color: rgb(0, 0, 0, 0.7);
+    width: 100%;
+    height: 100%;
+}
+.catalog-menu__content {
+    max-width: 1228px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+// ======================================================
+// SIDEBAR
+// ======================================================
+
+.catalog-sidebar {
+    background: white;
+    flex-grow: 1;
+    max-width: 296px;
+    min-width: 296px;
+
+}
+
+.catalog-sidebar__item {
+  width: 100%;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-left: 30px;
+  padding-right: 20px;
+
+  background: transparent;
+  font-family: $font-family-second;
+  font-weight: $font-weight-semibold;
+  font-size: 14px;
+  border: none;
+
+  color: #111111;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.catalog-sidebar__item:hover {
+  background: #f2f2f2;
+}
+
+.catalog-sidebar__item.active {
+  background: #e9f8e9;
+
+  color: #111111;
+
+  border-left: 4px solid #36DD65;
+}
+
+.catalog-sidebar__icon {
+    width: 8px;
+    height: 8px;
+    border-top: 2px solid black;
+    border-right: 2px solid black;
+    transform: rotate(45deg);
+    margin-top: 2px;
+}
+
+// ======================================================
+// CONTENT
+// ======================================================
+
+.header-catalog-content {
+  flex-grow: 1;
+  background-color: white;
+  height: 400px;
+  overflow-y: auto;
+
+  &::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  background: transparent;
+  }
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+// ======================================================
+// FILTER
+// ======================================================
+.header-catalog-filters {
+  display: grid;
+  &.grid-cols-1 {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  
+  &.grid-cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  &.grid-cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  &.grid-cols-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  &.grid-cols-5 {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  &.grid-cols-6 {
+    grid-template-columns: repeat(6, 1fr);
+    .header-catalog-filter {
+      padding: 0 34px;
+    }
+    .header-catalog-filter__link {
+      &:hover {
+        // color: #49b749;
+        margin-left: -34px;
+        margin-right: -34px;
+        padding: 0 34px 0;
+        background-color: #DFFFE8;
+      }
+    }
+}
+.header-catalog-filter {
+  padding: 0px 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-left: 1px solid #C9CDD8;
+  border-top: 1px solid #C9CDD8;
+  border-bottom: 1px solid #C9CDD8;
+  font-size: 14px;
+  font-weight: $font-weight-medium;
+  font-family: $font-family-main;
+  line-height: 3;
+  min-height: 400px;
+}
+.header-catalog-filter__title {
+  font-size: 15px;
+  font-weight: 700;
+
+  color: #111111;
+}
+
+.header-catalog-filter__values {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.header-catalog-filter__link {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  font-size: 14px;
+
+  color: #333333;
+
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+.header-catalog-filter__link {
+  &:hover {
+    // color: #49b749;
+    margin-left: -44px;
+    margin-right: -44px;
+    padding: 0 44px 0;
+    background-color: #DFFFE8;
+    // &::before {
+    // content: '';
+    // position: absolute;
+    // top: 0;
+    // left: -44px;
+    // right: -44px;
+    // height: 100%;
+    // background-color: transparent;
+    // z-index: -1;
+    // transition: background-color 0.2s ease;
+    // }
+  }
+}
+.header-catalog-filter__count {
+  font-size: 14px;
+  font-weight: $font-weight-regular;
+  font-family: $font-family-main;
+  color: #A2A6B0;
+}
+}
